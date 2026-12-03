@@ -1,0 +1,24 @@
+{
+    "schema":  1,
+    "version":  "2026.12.03.1",
+    "files":  [
+                  {
+                      "name":  "etcitemgrp.dat",
+                      "size":  209072,
+                      "sha256":  "27FCFB2625350E0FCA98440BE6C43F58C22DFC931AD909B01C379369FB9B282A",
+                      "url":  "files/etcitemgrp.dat"
+                  },
+                  {
+                      "name":  "itemname-k.dat",
+                      "size":  538416,
+                      "sha256":  "9DEB3FD42595D34D0F5FDF72D2D4BBD4A703E4692B95F57FF12DE1A7EDE53385",
+                      "url":  "files/itemname-k.dat"
+                  },
+                  {
+                      "name":  "itemname-e.dat",
+                      "size":  543024,
+                      "sha256":  "2B7E462FD214BF22618FB708F121CAEA7E3EB266736F9961EFE91EFD9876B6E3",
+                      "url":  "files/itemname-e.dat"
+                  }
+              ]
+}
