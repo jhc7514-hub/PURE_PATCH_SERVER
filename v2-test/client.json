@@ -1,0 +1,41 @@
+{
+    "schema":  2,
+    "version":  "2026.12.5.1",
+    "files":  [
+                  {
+                      "path":  "systemH5/etcitemgrp.dat",
+                      "action":  "put",
+                      "size":  209072,
+                      "sha256":  "27fcfb2625350e0fca98440be6c43f58c22dfc931ad909b01c379369fb9b282a",
+                      "url":  "files/27fcfb2625350e0fca98440be6c43f58c22dfc931ad909b01c379369fb9b282a"
+                  },
+                  {
+                      "path":  "systemH5/Interface.xdat",
+                      "action":  "put",
+                      "size":  1761153,
+                      "sha256":  "4d229b178a25f5decdb71dc494e117016eaf651018fa47a4409366f59828009e",
+                      "url":  "files/4d229b178a25f5decdb71dc494e117016eaf651018fa47a4409366f59828009e"
+                  },
+                  {
+                      "path":  "systemH5/itemname-e.dat",
+                      "action":  "put",
+                      "size":  543024,
+                      "sha256":  "2b7e462fd214bf22618fb708f121caea7e3eb266736f9961efe91efd9876b6e3",
+                      "url":  "files/2b7e462fd214bf22618fb708f121caea7e3eb266736f9961efe91efd9876b6e3"
+                  },
+                  {
+                      "path":  "systemH5/itemname-k.dat",
+                      "action":  "put",
+                      "size":  538416,
+                      "sha256":  "9deb3fd42595d34d0f5fdf72d2d4bbd4a703e4692b95f57ff12de1a7ede53385",
+                      "url":  "files/9deb3fd42595d34d0f5fdf72d2d4bbd4a703e4692b95f57ff12de1a7ede53385"
+                  },
+                  {
+                      "path":  "systemH5/sysstring-k.dat",
+                      "action":  "put",
+                      "size":  21424,
+                      "sha256":  "451b98bb31ba23d62f4036ffb914fa43a4a442faa0d09f9e81227d4e66a79b8e",
+                      "url":  "files/451b98bb31ba23d62f4036ffb914fa43a4a442faa0d09f9e81227d4e66a79b8e"
+                  }
+              ]
+}
