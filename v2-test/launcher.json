@@ -1,7 +1,1 @@
-{
-    "schema":  2,
-    "version":  "2.8.0.1",
-    "size":  709632,
-    "sha256":  "4ed432c12ad1205b27601030427a26d3b262a458ea046259df1186e8cacad7ce",
-    "url":  "launcher/4ed432c12ad1205b27601030427a26d3b262a458ea046259df1186e8cacad7ce.exe"
-}
+{"schema":2,"version":"2.8.0.3","size":714240,"sha256":"444dfac6d8d96fe134f9661de07a0e3418e4ef51f3c746e76383fd98a3198518","url":"launcher/444dfac6d8d96fe134f9661de07a0e3418e4ef51f3c746e76383fd98a3198518.exe"}
